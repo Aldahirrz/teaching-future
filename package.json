@@ -1,0 +1,34 @@
+{
+  "name": "teaching-future",
+  "version": "0.1.0",
+  "description": "Kit de presentaciones de alto impacto para educadores de tecnología — Slidev + Motion Canvas + Three.js + OBS",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "setup": "npm install --workspaces",
+
+    "slides":     "npm run module:4g --workspace=packages/slides",
+    "animations": "npm run serve --workspace=packages/animations",
+
+    "module:4g":       "npm run module:4g --workspace=packages/slides",
+    "module:4g-torre": "npm run module:4g-torre --workspace=packages/slides",
+    "module:redes":    "npm run module:redes --workspace=packages/slides",
+    "module:ccna-osi": "npm run module:ccna-osi --workspace=packages/slides",
+    "module:ccna-tcp": "npm run module:ccna-tcp --workspace=packages/slides",
+    "module:ccna-sub": "npm run module:ccna-sub --workspace=packages/slides",
+
+    "build:slides":     "npm run build --workspace=packages/slides",
+    "build:animations": "npm run build --workspace=packages/animations"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "education", "streaming", "slidev", "motion-canvas",
+    "three.js", "OBS", "presentation", "teaching", "networking", "4G", "LTE", "CCNA"
+  ],
+  "author": "teaching-future contributors",
+  "license": "MIT"
+}

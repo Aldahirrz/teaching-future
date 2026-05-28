@@ -1,0 +1,23 @@
+{
+  "name": "@teaching-future/slides",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "slidev slides.md --open --port 3030",
+    "build": "slidev build",
+    "export": "slidev export",
+
+    "module:4g":          "slidev slides.md --open --port 3030",
+    "module:4g-torre":    "slidev torre4g.md --open --port 3031",
+    "module:redes":       "slidev redes-evolucion.md --open --port 3032",
+    "module:ccna-osi":    "slidev ccna-osi.md --open --port 3033",
+    "module:ccna-tcp":    "slidev ccna-tcp.md --open --port 3034",
+    "module:ccna-sub":    "slidev ccna-subnetting.md --open --port 3035"
+  },
+  "dependencies": {
+    "@slidev/cli": "^0.49.0",
+    "@slidev/theme-default": "latest",
+    "three": "^0.165.0",
+    "@types/three": "^0.165.0"
+  }
+}
